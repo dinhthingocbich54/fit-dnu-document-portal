@@ -1,0 +1,4 @@
+interface:
+  display_name: "Phân quyền văn bản"
+  short_description: "Phân quyền văn bản cho cổng văn bản FIT DNU"
+  default_prompt: "Dùng $portal-access để thực hiện yêu cầu về phân quyền văn bản và báo kết quả kiểm tra."

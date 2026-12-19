@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lưu trữ và chuyển đổi dữ liệu"
+  short_description: "Lưu trữ và chuyển đổi dữ liệu cho cổng văn bản FIT DNU"
+  default_prompt: "Dùng $portal-storage để thực hiện yêu cầu về lưu trữ và chuyển đổi dữ liệu và báo kết quả kiểm tra."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Công cụ phát triển"
+  short_description: "Công cụ phát triển cho cổng văn bản FIT DNU"
+  default_prompt: "Dùng $portal-tooling để thực hiện yêu cầu về công cụ phát triển và báo kết quả kiểm tra."

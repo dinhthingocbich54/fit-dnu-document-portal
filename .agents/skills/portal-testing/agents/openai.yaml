@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kiểm thử hồi quy"
+  short_description: "Kiểm thử hồi quy cho cổng văn bản FIT DNU"
+  default_prompt: "Dùng $portal-testing để thực hiện yêu cầu về kiểm thử hồi quy và báo kết quả kiểm tra."

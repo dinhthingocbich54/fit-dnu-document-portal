@@ -1,0 +1,4 @@
+interface:
+  display_name: "API và hợp đồng dữ liệu"
+  short_description: "API và hợp đồng dữ liệu cho cổng văn bản FIT DNU"
+  default_prompt: "Dùng $portal-api để thực hiện yêu cầu về api và hợp đồng dữ liệu và báo kết quả kiểm tra."
